@@ -1,0 +1,20 @@
+{
+  "bag_path": "C:\\Program Files\\OrbbecSDK 2.8.6\\tools\\output\\RecordFile\\Orbbec Gemini 2_AY37943022F_20260529110339.bag",
+  "total_frames": 200,
+  "dropped_frames": 0,
+  "has_color": true,
+  "depth_scale_m": 0.001,
+  "depth_resolution": "1280\u00d7800",
+  "pointcloud": true,
+  "filters_applied": [
+    "DisparityTransform",
+    "EdgeNoiseRemovalFilter",
+    "SpatialAdvancedFilter",
+    "TemporalFilter",
+    "HoleFillingFilter",
+    "ThresholdFilter"
+  ],
+  "camera_model": "Orbbec Gemini 2(Playback)",
+  "serial_number": "AY37943022F",
+  "color_resolution": "1920\u00d71080"
+}

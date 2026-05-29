@@ -893,3 +893,959 @@
 [05/29 10:23:52.262651][info][9532][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
 [05/29 10:23:52.262753][info][9532][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
 [05/29 10:23:52.493850][warning][19320][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**431 logs in 14997ms, last: 10:23:52.125374**]
+[05/29 10:42:31.854305][info][12688][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:42:31.854322][info][12688][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:42:31.854327][info][12688][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:42:32.869887][info][12688][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:42:32.869946][info][12688][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:42:32.870265][warning][12688][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:42:32.870329][warning][12688][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:42:32.870476][warning][12688][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:42:32.957601][info][12688][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:42:32.957637][info][12688][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x19675F09370
+[05/29 10:42:33.016527][info][12688][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:42:33.016995][info][12688][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:42:33.017009][info][12688][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:42:33.017017][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:42:33.017020][info][12688][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:42:33.042093][info][12688][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:42:33.042105][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:42:33.042110][info][12688][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:42:33.046572][info][12688][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:42:33.046577][info][12688][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:42:33.227681][info][9492][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:42:33.234804][info][21932][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:42:33.635736][warning][3516][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:42:36.640626][warning][3516][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3004ms**]
+[05/29 10:42:38.237208][info][9980][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.746458fps
+[05/29 10:42:38.243258][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.758339fps
+[05/29 10:42:38.244217][info][9492][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:42:38.244283][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.952078fps
+[05/29 10:42:42.653606][warning][19916][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**176 logs in 6012ms**]
+[05/29 10:42:43.240541][info][18096][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=28.982613fps
+[05/29 10:42:43.255861][info][9408][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.928171fps
+[05/29 10:42:43.256152][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.928171fps
+[05/29 10:42:43.264098][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=28.878710fps
+[05/29 10:42:48.261194][info][21932][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.675364fps
+[05/29 10:42:48.266240][info][9408][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.740517fps
+[05/29 10:42:48.266578][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.740517fps
+[05/29 10:42:48.272244][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.552717fps
+[05/29 10:42:53.268115][info][9980][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.964043fps
+[05/29 10:42:53.286323][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.115677fps
+[05/29 10:42:53.313340][info][18096][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.720627fps
+[05/29 10:42:53.314095][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.720627fps
+[05/29 10:42:54.659614][warning][19916][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**351 logs in 12006ms**]
+[05/29 10:42:58.278380][info][21932][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.740517fps
+[05/29 10:42:58.346951][info][9980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.001987fps
+[05/29 10:42:58.347273][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.001987fps
+[05/29 10:42:58.352123][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.615005fps
+[05/29 10:43:03.288763][info][21932][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:43:03.390024][info][21932][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.942493fps
+[05/29 10:43:03.390619][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.942493fps
+[05/29 10:43:03.391429][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.966263fps
+[05/29 10:43:08.313417][info][9492][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.657642fps
+[05/29 10:43:08.414688][info][9980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.055731fps
+[05/29 10:43:08.415304][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.049751fps
+[05/29 10:43:08.455362][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.620852fps
+[05/29 10:43:13.331444][info][9980][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.693104fps
+[05/29 10:43:13.417084][info][9492][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=28.788485fps
+[05/29 10:43:13.417155][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=28.788485fps
+[05/29 10:43:13.481862][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.844807fps
+[05/29 10:43:18.352913][info][21932][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.874527fps
+[05/29 10:43:18.436982][info][21932][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.681274fps
+[05/29 10:43:18.437406][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.687189fps
+[05/29 10:43:18.490027][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.952078fps
+[05/29 10:43:18.661472][warning][3516][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**707 logs in 24001ms**]
+[05/29 10:43:23.372030][info][18096][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.687189fps
+[05/29 10:43:23.438434][info][18096][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.994001fps
+[05/29 10:43:23.438522][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.994001fps
+[05/29 10:43:23.538721][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.510796fps
+[05/29 10:43:28.373691][info][9980][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.394121fps
+[05/29 10:43:28.451136][info][9980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.922203fps
+[05/29 10:43:28.451592][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.922203fps
+[05/29 10:43:28.546098][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.558619fps
+[05/29 10:43:33.383839][info][9980][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.141716fps
+[05/29 10:43:33.464179][info][21932][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.928171fps
+[05/29 10:43:33.464532][info][3516][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.922203fps
+[05/29 10:43:33.555832][info][19916][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.147535fps
+[05/29 10:43:34.163369][info][12688][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:43:34.163385][info][12688][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:43:34.163407][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:43:34.200609][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:43:34.200871][info][12688][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:43:34.200883][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:43:34.260396][info][12688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:43:34.260647][info][12688][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:43:34.260650][info][12688][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:43:34.261035][info][12688][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:43:34.265413][info][12688][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x19675F09370
+[05/29 10:43:34.265498][info][12688][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:43:34.265551][info][12688][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:43:34.894660][warning][7232][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**456 logs in 16233ms, last: 10:43:34.160045**]
+[05/29 10:50:10.444442][info][23032][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:50:10.444462][info][23032][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:50:10.444467][info][23032][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:50:11.460813][info][23032][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:50:11.460874][info][23032][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:50:11.461228][warning][23032][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:50:11.461302][warning][23032][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:50:11.461366][warning][23032][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:50:11.544619][info][23032][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:50:11.544655][info][23032][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x272A658B070
+[05/29 10:50:11.609813][info][23032][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:50:11.611223][info][23032][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:50:11.611251][info][23032][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:50:11.611260][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:50:11.611264][info][23032][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:50:11.637582][info][23032][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:50:11.637594][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:50:11.637599][info][23032][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:50:11.642348][info][23032][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:50:11.642354][info][23032][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:50:11.807687][info][16708][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:50:11.808376][info][13520][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:50:12.214653][warning][12476][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:50:15.227961][warning][12476][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**87 logs in 3013ms**]
+[05/29 10:50:16.815868][info][13520][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.151758fps
+[05/29 10:50:16.815992][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.157780fps
+[05/29 10:50:16.817291][info][13520][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=27.356230fps
+[05/29 10:50:16.837546][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=27.301714fps
+[05/29 10:50:21.233930][warning][12476][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**177 logs in 6005ms**]
+[05/29 10:50:21.826533][info][13520][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:50:21.826650][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:50:21.827434][info][14944][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.341316fps
+[05/29 10:50:21.926057][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.082333fps
+[05/29 10:50:26.836287][info][16708][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:50:26.836388][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:50:26.837770][info][15100][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.540916fps
+[05/29 10:50:26.969811][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.545904fps
+[05/29 10:50:31.846370][info][15100][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:50:31.846447][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:50:31.847914][info][15100][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.540916fps
+[05/29 10:50:31.989835][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.880478fps
+[05/29 10:50:33.238721][warning][12476][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**352 logs in 12004ms**]
+[05/29 10:50:36.863617][info][18980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.898344fps
+[05/29 10:50:36.864212][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.898344fps
+[05/29 10:50:36.865731][info][13520][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.693104fps
+[05/29 10:50:36.998362][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.746458fps
+[05/29 10:50:41.866961][info][18980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.982012fps
+[05/29 10:50:41.867065][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.982012fps
+[05/29 10:50:41.868304][info][15100][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.988007fps
+[05/29 10:50:42.023495][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.850746fps
+[05/29 10:50:46.877242][info][14944][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:50:46.877369][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:50:46.878611][info][13520][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.341316fps
+[05/29 10:50:47.052130][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.435163fps
+[05/29 10:50:51.896868][info][15100][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.886431fps
+[05/29 10:50:51.897307][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.880478fps
+[05/29 10:50:51.902563][info][16708][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.259554fps
+[05/29 10:50:52.076243][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.060509fps
+[05/29 10:50:56.928952][info][18980][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.809221fps
+[05/29 10:50:56.930903][info][14944][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.435163fps
+[05/29 10:50:56.972570][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.556652fps
+[05/29 10:50:57.133639][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.464108fps
+[05/29 10:50:57.273249][warning][12476][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**705 logs in 24034ms**]
+[05/29 10:51:01.941035][info][13520][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.127693fps
+[05/29 10:51:01.974717][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.387846fps
+[05/29 10:51:01.976494][info][16708][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.131987fps
+[05/29 10:51:02.150216][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.300377fps
+[05/29 10:51:06.951893][info][15100][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:51:06.985478][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:51:06.986565][info][14944][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:51:07.165805][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.910271fps
+[05/29 10:51:11.961931][info][13520][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:51:11.995464][info][10536][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.946098fps
+[05/29 10:51:11.996574][info][13520][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.546816fps
+[05/29 10:51:12.174925][info][12476][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.546816fps
+[05/29 10:51:12.175319][info][23032][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:51:12.175329][info][23032][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:51:12.175365][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:51:12.231891][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:51:12.232154][info][23032][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:51:12.232168][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:51:12.301026][info][23032][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:51:12.301272][info][23032][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:51:12.301276][info][23032][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:51:12.301765][info][23032][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:51:12.305192][info][23032][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x272A658B070
+[05/29 10:51:12.305401][info][23032][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:51:12.305521][info][23032][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:51:13.520973][warning][15212][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**440 logs in 16247ms, last: 10:51:12.174905**]
+[05/29 10:55:23.704453][info][19328][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:55:23.704474][info][19328][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:55:23.704478][info][19328][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:55:24.734861][info][19328][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:55:24.734925][info][19328][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:55:24.735469][warning][19328][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:55:24.735719][warning][19328][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:55:24.735795][warning][19328][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:55:24.817398][info][19328][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:55:24.817433][info][19328][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1B4CF8B5590
+[05/29 10:55:24.874887][info][19328][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:55:24.875304][info][19328][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:55:24.875318][info][19328][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:55:24.875326][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:55:24.875329][info][19328][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:55:24.901166][info][19328][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:55:24.901177][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:55:24.901182][info][19328][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:55:24.905620][info][19328][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:55:24.905623][info][19328][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:55:25.078648][info][11780][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:55:25.104745][info][24448][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:55:25.545510][warning][13936][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:55:28.551442][warning][13936][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3005ms**]
+[05/29 10:55:30.107345][info][24448][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.025850fps
+[05/29 10:55:30.108017][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.031822fps
+[05/29 10:55:30.122933][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.752398fps
+[05/29 10:55:30.125913][info][11780][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.874527fps
+[05/29 10:55:34.563351][warning][17220][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**177 logs in 6011ms**]
+[05/29 10:55:35.130234][info][9496][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.176657fps
+[05/29 10:55:35.133805][info][9496][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.043772fps
+[05/29 10:55:35.134234][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.037796fps
+[05/29 10:55:35.140531][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.294538fps
+[05/29 10:55:40.135123][info][16212][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.370628fps
+[05/29 10:55:40.141588][info][9252][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.952078fps
+[05/29 10:55:40.141692][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.958059fps
+[05/29 10:55:40.142320][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.394121fps
+[05/29 10:55:45.145034][info][16212][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:55:45.150260][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.952078fps
+[05/29 10:55:45.152923][info][16212][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:55:45.152981][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:55:46.589106][warning][17220][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**353 logs in 12025ms**]
+[05/29 10:55:50.147715][info][9252][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.788086fps
+[05/29 10:55:50.163667][info][9496][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:55:50.164039][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:55:50.171245][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.675364fps
+[05/29 10:55:55.169903][info][11780][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.470331fps
+[05/29 10:55:55.173972][info][9496][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:55:55.174272][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:55:55.180042][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.347176fps
+[05/29 10:56:00.184646][info][9496][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.511467fps
+[05/29 10:56:00.191389][info][11780][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.693104fps
+[05/29 10:56:00.191704][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.699022fps
+[05/29 10:56:00.197279][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.699022fps
+[05/29 10:56:05.202270][info][24448][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:56:05.202964][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:56:05.208189][info][9496][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.862633fps
+[05/29 10:56:05.239733][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.750101fps
+[05/29 10:56:10.207787][info][24448][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.964043fps
+[05/29 10:56:10.208184][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.970030fps
+[05/29 10:56:10.229772][info][9252][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.067703fps
+[05/29 10:56:10.268029][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.230709fps
+[05/29 10:56:10.604364][warning][17220][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**705 logs in 24015ms**]
+[05/29 10:56:15.214024][info][11780][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.964043fps
+[05/29 10:56:15.214125][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.964043fps
+[05/29 10:56:15.239737][info][24448][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.540916fps
+[05/29 10:56:15.315660][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.324352fps
+[05/29 10:56:20.223652][info][16212][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:56:20.223728][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.946098fps
+[05/29 10:56:20.261985][info][11780][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=28.878710fps
+[05/29 10:56:20.356685][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=28.764135fps
+[05/29 10:56:25.235971][info][16212][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.728651fps
+[05/29 10:56:25.236248][info][17220][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.722721fps
+[05/29 10:56:25.269128][info][24448][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=24.965050fps
+[05/29 10:56:25.378852][info][13936][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=25.288731fps
+[05/29 10:56:26.536078][info][19328][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:56:26.536096][info][19328][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:56:26.536114][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:56:26.573352][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:56:26.573594][info][19328][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:56:26.573604][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:56:26.634725][info][19328][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:56:26.634947][info][19328][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:56:26.634951][info][19328][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:56:26.635323][info][19328][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:56:26.637102][info][19328][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1B4CF8B5590
+[05/29 10:56:26.637197][info][19328][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:56:26.637249][info][19328][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:56:27.202918][warning][15680][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**466 logs in 16598ms, last: 10:56:26.537149**]
+[05/29 14:27:36.808141][warning][13132][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:27:36.810455][info][13132][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x20FFEF14010
+[05/29 14:27:36.811613][warning][13132][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:27:36.811632][warning][13132][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:27:36.811866][warning][13132][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:27:36.811880][warning][13132][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:27:36.811921][info][13132][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:27:36.812019][info][13132][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:27:36.812109][info][13132][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:27:36.812114][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:27:36.812117][info][13132][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:27:36.812243][info][13132][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:27:36.812247][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:27:36.812250][info][13132][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:27:36.812383][info][13132][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:27:36.812389][info][13132][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:27:36.814970][info][9700][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:27:36.834231][info][16956][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:27:36.836685][info][13132][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:27:36.836688][info][13132][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:27:36.836699][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:27:36.836968][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:27:36.837025][info][13132][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:27:36.837029][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:27:36.837377][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:27:36.837471][info][13132][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:27:36.837474][info][13132][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:27:36.837486][info][13132][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:27:36.838309][info][13132][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:27:36.838322][info][13132][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:27:36.838331][info][13132][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:27:36.838334][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:27:36.838337][info][13132][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:27:36.838452][info][13132][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:27:36.838457][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:27:36.838461][info][13132][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:27:36.838533][info][13132][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:27:36.838534][info][13132][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:27:36.838543][info][13132][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:27:36.838544][info][13132][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:27:36.838547][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STOPPING@Depth
+[05/29 14:27:36.838664][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:27:36.838666][info][13132][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:27:36.838668][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STOPPING@Color
+[05/29 14:27:36.840618][info][13132][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:27:36.840622][info][13132][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:27:36.840623][info][13132][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:27:36.840630][info][13132][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:27:36.842711][info][13132][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x20FFEF14010
+[05/29 14:27:36.842856][info][13132][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:27:36.842861][info][13132][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:30:56.033713][warning][6072][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:30:56.034223][info][6072][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1DC5BE60980
+[05/29 14:30:56.034641][warning][6072][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:30:56.034665][warning][6072][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:30:56.034717][warning][6072][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:30:56.034725][warning][6072][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:30:56.034778][info][6072][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:30:56.034792][info][6072][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:30:56.034805][info][6072][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:30:56.034809][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:30:56.034812][info][6072][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:30:56.034975][info][6072][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:30:56.034980][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:30:56.034983][info][6072][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:30:56.035076][info][6072][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:30:56.035077][info][6072][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:30:56.039152][info][15772][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:30:56.057238][info][21468][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:30:56.059523][info][6072][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:30:56.059528][info][6072][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:30:56.059539][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:30:56.059682][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:30:56.059788][info][6072][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:30:56.059795][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:30:56.060251][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:30:56.060332][info][6072][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:30:56.060334][info][6072][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:30:56.060348][info][6072][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:30:56.060824][info][6072][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:30:56.060841][info][6072][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:30:56.060852][info][6072][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:30:56.060856][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:30:56.060859][info][6072][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:30:56.060977][info][6072][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:30:56.060980][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:30:56.060983][info][6072][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:30:56.061062][info][6072][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:30:56.061062][info][6072][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:30:56.061070][info][6072][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:30:56.061071][info][6072][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:30:56.061073][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STOPPING@Depth
+[05/29 14:30:56.061206][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:30:56.061209][info][6072][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:30:56.061211][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STOPPING@Color
+[05/29 14:30:56.063304][info][6072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:30:56.063308][info][6072][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:30:56.063310][info][6072][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:30:56.063316][info][6072][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:30:56.064819][info][6072][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1DC5BE60980
+[05/29 14:30:56.064857][info][6072][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:30:56.064860][info][6072][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:35:02.321978][warning][12952][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:35:02.322397][info][12952][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x202F12E4F90
+[05/29 14:35:02.322848][warning][12952][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:35:02.322868][warning][12952][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:35:02.322930][warning][12952][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:35:02.322935][warning][12952][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:35:02.322978][info][12952][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:35:02.322993][info][12952][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:35:02.323003][info][12952][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:35:02.323019][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:35:02.323021][info][12952][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:35:02.323157][info][12952][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:35:02.323163][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:35:02.323166][info][12952][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:35:02.323297][info][12952][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:35:02.323298][info][12952][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:35:02.325729][info][16468][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:35:02.342083][info][25472][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:35:02.344750][info][12952][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:35:02.344755][info][12952][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:35:02.344765][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:35:02.344915][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:35:02.344975][info][12952][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:35:02.344980][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:35:02.345846][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:35:02.345919][info][12952][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:35:02.345922][info][12952][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:35:02.345934][info][12952][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:35:02.346334][info][12952][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:35:02.346345][info][12952][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:35:02.346355][info][12952][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:35:02.346357][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:35:02.346360][info][12952][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:35:02.346481][info][12952][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:35:02.346486][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:35:02.346489][info][12952][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:35:02.346571][info][12952][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:35:02.346572][info][12952][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:35:02.348329][info][5564][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:35:02.349585][info][3544][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:35:02.769951][info][12952][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:35:02.770004][info][12952][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:35:02.770020][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:35:02.770165][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:35:02.770267][info][12952][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:35:02.770272][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:35:02.770359][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:35:02.770434][info][12952][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:35:02.770436][info][12952][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:35:02.770448][info][12952][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:35:02.771787][info][12952][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x202F12E4F90
+[05/29 14:35:02.772301][info][12952][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:35:02.772305][info][12952][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:40:27.428218][warning][7224][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:40:27.428780][info][7224][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x2CFFB74C890
+[05/29 14:40:27.429302][warning][7224][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:40:27.429324][warning][7224][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:40:27.429370][warning][7224][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:40:27.429374][warning][7224][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:40:27.429418][info][7224][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:40:27.429430][info][7224][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:40:27.429441][info][7224][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:40:27.429445][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:40:27.429447][info][7224][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:40:27.429598][info][7224][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:40:27.429604][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:40:27.429607][info][7224][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:40:27.429743][info][7224][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:40:27.429745][info][7224][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:40:27.433564][info][10256][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:40:27.468863][info][2424][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:40:27.471238][info][7224][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:40:27.471243][info][7224][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:40:27.471255][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:40:27.471418][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:40:27.471554][info][7224][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:40:27.471560][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:40:27.472316][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:40:27.472373][info][7224][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:40:27.472374][info][7224][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:40:27.472386][info][7224][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:40:27.472812][info][7224][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:40:27.472823][info][7224][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:40:27.472834][info][7224][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:40:27.472842][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:40:27.472845][info][7224][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:40:27.472965][info][7224][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:40:27.472970][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:40:27.472973][info][7224][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:40:27.473059][info][7224][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:40:27.473060][info][7224][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:40:27.474682][info][16972][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:40:27.475963][info][22168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:40:28.037390][info][7224][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:40:28.037406][info][7224][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:40:28.037417][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:40:28.037582][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:40:28.037664][info][7224][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:40:28.037670][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:40:28.037745][info][7224][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:40:28.037818][info][7224][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:40:28.037821][info][7224][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:40:28.037835][info][7224][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:40:28.039241][info][7224][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x2CFFB74C890
+[05/29 14:40:28.043437][info][7224][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:40:28.043442][info][7224][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:43:59.555556][warning][9044][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:43:59.556031][info][9044][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x22D8EC92D20
+[05/29 14:43:59.556409][warning][9044][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:43:59.556431][warning][9044][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:43:59.556479][warning][9044][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:43:59.556484][warning][9044][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:43:59.556526][info][9044][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:43:59.556538][info][9044][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:43:59.556549][info][9044][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:43:59.556554][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:43:59.556556][info][9044][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:43:59.556672][info][9044][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:43:59.556677][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:43:59.556680][info][9044][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:43:59.556773][info][9044][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:43:59.556775][info][9044][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:43:59.559275][info][16688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:43:59.580623][info][21516][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:43:59.582320][info][9044][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:43:59.582325][info][9044][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:43:59.582337][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:43:59.582529][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:43:59.582617][info][9044][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:43:59.582622][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:43:59.583412][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:43:59.583464][info][9044][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:43:59.583465][info][9044][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:43:59.583478][info][9044][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:43:59.583881][info][9044][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:43:59.583895][info][9044][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:43:59.583905][info][9044][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:43:59.583908][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:43:59.583911][info][9044][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:43:59.584042][info][9044][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:43:59.584047][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:43:59.584051][info][9044][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:43:59.584126][info][9044][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:43:59.584127][info][9044][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:43:59.585845][info][20336][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:43:59.586975][info][18492][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:44:00.118057][info][9044][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:44:00.118071][info][9044][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:44:00.118089][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:44:00.118259][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:44:00.118416][info][9044][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:44:00.118422][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:44:00.118517][info][9044][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:44:00.118590][info][9044][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:44:00.118592][info][9044][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:44:00.118606][info][9044][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:44:00.119967][info][9044][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x22D8EC92D20
+[05/29 14:44:00.121851][info][9044][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:44:00.121855][info][9044][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:46:35.914503][warning][18428][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:46:35.915505][info][18428][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1CF7E57B4E0
+[05/29 14:46:35.916574][warning][18428][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:46:35.916635][warning][18428][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:46:35.916769][warning][18428][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:46:35.916808][warning][18428][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:46:35.916906][info][18428][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:46:35.916935][info][18428][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:46:35.916957][info][18428][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:46:35.916966][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:46:35.916971][info][18428][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:46:35.917252][info][18428][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:46:35.917259][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:46:35.917265][info][18428][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:46:35.917461][info][18428][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:46:35.917464][info][18428][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:46:35.921524][info][21388][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:46:35.943209][info][19848][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:46:35.944902][info][18428][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:46:35.944910][info][18428][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:46:35.944929][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:46:35.945194][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:46:35.945329][info][18428][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:46:35.945336][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:46:35.945819][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:46:35.945907][info][18428][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:46:35.945908][info][18428][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:46:35.945920][info][18428][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:46:35.946442][info][18428][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:46:35.946454][info][18428][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:46:35.946464][info][18428][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:46:35.946467][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:46:35.946470][info][18428][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:46:35.946580][info][18428][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:46:35.946585][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:46:35.946588][info][18428][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:46:35.946700][info][18428][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:46:35.946701][info][18428][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:46:35.948263][info][24608][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:46:35.949303][info][25296][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:46:36.551812][info][18428][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:46:36.551824][info][18428][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:46:36.551835][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:46:36.552042][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:46:36.552153][info][18428][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:46:36.552158][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:46:36.555452][info][18428][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:46:36.555529][info][18428][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:46:36.555531][info][18428][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:46:36.555542][info][18428][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:46:36.557298][info][18428][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1CF7E57B4E0
+[05/29 14:46:36.560382][info][18428][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:46:36.560390][info][18428][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:49:28.861673][warning][15800][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:49:28.862098][info][15800][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x25AB6E4CA10
+[05/29 14:49:28.862498][warning][15800][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:49:28.862518][warning][15800][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:49:28.862563][warning][15800][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:49:28.862568][warning][15800][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:49:28.862664][info][15800][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:49:28.862676][info][15800][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:49:28.862687][info][15800][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:49:28.862691][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:49:28.862693][info][15800][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:49:28.862813][info][15800][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:49:28.862815][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:49:28.862817][info][15800][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:49:28.862881][info][15800][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:49:28.862882][info][15800][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:49:28.866107][info][12552][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:49:28.894710][info][3512][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:49:28.896349][info][15800][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:49:28.896353][info][15800][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:49:28.896364][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:49:28.896504][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:49:28.896588][info][15800][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:49:28.896593][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:49:28.897368][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:49:28.897420][info][15800][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:49:28.897421][info][15800][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:49:28.897433][info][15800][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:49:28.897916][info][15800][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:49:28.897928][info][15800][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:49:28.897938][info][15800][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:49:28.897941][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:49:28.897944][info][15800][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:49:28.898065][info][15800][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:49:28.898070][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:49:28.898073][info][15800][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:49:28.898167][info][15800][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:49:28.898168][info][15800][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:49:28.899674][info][11436][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:49:28.900873][info][13248][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:49:29.414726][info][15800][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:49:29.414741][info][15800][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:49:29.414752][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:49:29.414944][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:49:29.415101][info][15800][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:49:29.415107][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:49:29.415167][info][15800][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:49:29.415254][info][15800][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:49:29.415256][info][15800][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:49:29.415270][info][15800][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:49:29.416817][info][15800][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x25AB6E4CA10
+[05/29 14:49:29.419419][info][15800][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:49:29.419424][info][15800][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:52:38.903569][warning][13168][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 14:52:38.904021][info][13168][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1DCD18F57C0
+[05/29 14:52:38.904446][warning][13168][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:52:38.904469][warning][13168][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 14:52:38.904522][warning][13168][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 14:52:38.904527][warning][13168][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 14:52:38.904572][info][13168][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:52:38.904585][info][13168][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:52:38.904597][info][13168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:52:38.904601][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:52:38.904604][info][13168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:52:38.904723][info][13168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:52:38.904728][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:52:38.904731][info][13168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:52:38.904829][info][13168][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:52:38.904830][info][13168][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:52:38.907241][info][19288][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:52:38.926151][info][13444][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:52:38.927552][info][13168][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:52:38.927557][info][13168][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:52:38.927569][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:52:38.927715][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:52:38.927806][info][13168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:52:38.927810][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:52:38.928658][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:52:38.928714][info][13168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:52:38.928715][info][13168][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:52:38.928726][info][13168][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:52:38.929204][info][13168][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 14:52:38.929218][info][13168][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 14:52:38.929229][info][13168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:52:38.929231][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 14:52:38.929234][info][13168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 14:52:38.929352][info][13168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:52:38.929357][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 14:52:38.929360][info][13168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 14:52:38.929461][info][13168][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 14:52:38.929463][info][13168][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 14:52:38.930919][info][24784][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 14:52:38.932020][info][8096][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 14:52:39.406939][info][13168][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 14:52:39.406957][info][13168][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 14:52:39.406978][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 14:52:39.407257][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 14:52:39.407436][info][13168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 14:52:39.407445][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 14:52:39.409908][info][13168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 14:52:39.410043][info][13168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 14:52:39.410045][info][13168][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 14:52:39.410058][info][13168][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 14:52:39.411651][info][13168][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1DCD18F57C0
+[05/29 14:52:39.412888][info][13168][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 14:52:39.412893][info][13168][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:36:46.773238][warning][7364][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 15:36:46.773748][info][7364][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x2864765D400
+[05/29 15:36:46.774174][warning][7364][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:36:46.774197][warning][7364][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 15:36:46.774281][warning][7364][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:36:46.774288][warning][7364][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 15:36:46.774332][info][7364][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:36:46.774344][info][7364][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:36:46.774354][info][7364][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:36:46.774358][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:36:46.774361][info][7364][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:36:46.774479][info][7364][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:36:46.774485][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:36:46.774488][info][7364][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:36:46.774582][info][7364][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:36:46.774584][info][7364][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:36:46.776963][info][3588][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:36:46.794856][info][5612][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:36:46.796347][info][7364][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:36:46.796351][info][7364][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:36:46.796361][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:36:46.796529][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:36:46.796589][info][7364][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:36:46.796595][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:36:46.797601][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:36:46.797680][info][7364][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:36:46.797686][info][7364][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:36:46.797701][info][7364][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:36:46.798119][info][7364][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:36:46.798131][info][7364][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:36:46.798140][info][7364][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:36:46.798143][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:36:46.798146][info][7364][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:36:46.798267][info][7364][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:36:46.798272][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:36:46.798275][info][7364][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:36:46.798365][info][7364][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:36:46.798367][info][7364][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:36:46.799929][info][15124][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:36:46.801088][info][25072][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:36:47.310650][info][7364][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:36:47.310669][info][7364][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:36:47.310685][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:36:47.310828][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:36:47.310995][info][7364][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:36:47.311000][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:36:47.311108][info][7364][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:36:47.311226][info][7364][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:36:47.311230][info][7364][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:36:47.311244][info][7364][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:36:47.314490][info][7364][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x2864765D400
+[05/29 15:36:47.316032][info][7364][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:36:47.316041][info][7364][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:49:55.029620][warning][8052][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 15:49:55.030099][info][8052][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x22409FA2980
+[05/29 15:49:55.030670][warning][8052][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:49:55.030697][warning][8052][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 15:49:55.030758][warning][8052][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:49:55.030764][warning][8052][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 15:49:55.030823][info][8052][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:49:55.030839][info][8052][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:49:55.030854][info][8052][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:49:55.030860][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:49:55.030862][info][8052][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:49:55.031041][info][8052][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:49:55.031048][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:49:55.031051][info][8052][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:49:55.031402][info][8052][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:49:55.031405][info][8052][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:49:55.035060][info][22356][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:49:55.055982][info][13520][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:49:55.057347][info][8052][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:49:55.057351][info][8052][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:49:55.057360][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:49:55.057510][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:49:55.057604][info][8052][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:49:55.057611][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:49:55.058447][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:49:55.058531][info][8052][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:49:55.058534][info][8052][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:49:55.058548][info][8052][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:49:55.059008][info][8052][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:49:55.059022][info][8052][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:49:55.059032][info][8052][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:49:55.059034][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:49:55.059037][info][8052][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:49:55.059156][info][8052][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:49:55.059161][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:49:55.059164][info][8052][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:49:55.059243][info][8052][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:49:55.059244][info][8052][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:49:55.060774][info][13648][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:49:55.061800][info][21192][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:49:55.738454][info][8052][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:49:55.738471][info][8052][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:49:55.738489][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:49:55.738735][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:49:55.738826][info][8052][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:49:55.738831][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:49:55.738945][info][8052][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:49:55.739034][info][8052][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:49:55.739037][info][8052][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:49:55.739050][info][8052][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:49:55.745104][info][8052][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x22409FA2980
+[05/29 15:49:55.745568][info][8052][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:49:55.745572][info][8052][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:50:59.828866][warning][6212][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 15:50:59.829311][info][6212][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1FDBAF0BE20
+[05/29 15:50:59.829801][warning][6212][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:50:59.829825][warning][6212][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 15:50:59.829868][warning][6212][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:50:59.829872][warning][6212][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 15:50:59.829912][info][6212][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:50:59.829924][info][6212][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:50:59.829934][info][6212][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:50:59.829938][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:50:59.829941][info][6212][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:50:59.830153][info][6212][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:50:59.830159][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:50:59.830162][info][6212][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:50:59.830265][info][6212][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:50:59.830266][info][6212][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:50:59.833169][info][12080][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:50:59.859393][info][24936][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:50:59.860935][info][6212][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:50:59.860939][info][6212][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:50:59.860952][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:50:59.861118][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:50:59.861224][info][6212][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:50:59.861233][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:50:59.862085][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:50:59.862145][info][6212][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:50:59.862148][info][6212][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:50:59.862162][info][6212][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:50:59.862650][info][6212][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:50:59.862668][info][6212][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:50:59.862677][info][6212][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:50:59.862680][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:50:59.862683][info][6212][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:50:59.862799][info][6212][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:50:59.862803][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:50:59.862807][info][6212][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:50:59.862894][info][6212][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:50:59.862895][info][6212][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:50:59.864375][info][21320][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:50:59.865374][info][5880][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:51:00.216973][info][6212][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:51:00.217023][info][6212][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:51:00.217037][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:51:00.217183][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:51:00.217247][info][6212][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:51:00.217252][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:51:00.217334][info][6212][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:51:00.217383][info][6212][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:51:00.217385][info][6212][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:51:00.217399][info][6212][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:51:00.218885][info][6212][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1FDBAF0BE20
+[05/29 15:51:00.219328][info][6212][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:51:00.219333][info][6212][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:51:26.121679][warning][19204][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 15:51:26.122114][info][19204][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x23BD7E61210
+[05/29 15:51:26.122948][warning][19204][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:51:26.122975][warning][19204][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 15:51:26.123025][warning][19204][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 15:51:26.123030][warning][19204][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 15:51:26.123076][info][19204][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:51:26.123089][info][19204][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:51:26.123100][info][19204][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:51:26.123105][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:51:26.123107][info][19204][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:51:26.123302][info][19204][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:51:26.123307][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:51:26.123310][info][19204][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:51:26.123497][info][19204][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:51:26.123499][info][19204][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:51:26.126080][info][9252][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:51:26.149335][info][21240][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:51:26.152105][info][19204][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:51:26.152110][info][19204][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:51:26.152123][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:51:26.152285][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:51:26.152460][info][19204][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:51:26.152466][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:51:26.152999][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:51:26.153075][info][19204][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:51:26.153076][info][19204][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:51:26.153089][info][19204][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:51:26.153529][info][19204][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 15:51:26.153543][info][19204][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 15:51:26.153554][info][19204][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:51:26.153557][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 15:51:26.153559][info][19204][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 15:51:26.153695][info][19204][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:51:26.153700][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 15:51:26.153703][info][19204][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 15:51:26.153794][info][19204][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 15:51:26.153796][info][19204][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 15:51:26.155520][info][14660][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 15:51:26.156616][info][12520][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 15:51:26.513257][info][19204][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 15:51:26.513309][info][19204][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 15:51:26.513327][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 15:51:26.513514][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 15:51:26.516551][info][19204][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 15:51:26.516559][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 15:51:26.516640][info][19204][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 15:51:26.516713][info][19204][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 15:51:26.516715][info][19204][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 15:51:26.516730][info][19204][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 15:51:26.518458][info][19204][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x23BD7E61210
+[05/29 15:51:26.518959][info][19204][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 15:51:26.518966][info][19204][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 16:15:39.538293][warning][7184][PlaybackDevicePort.cpp:376] Failed to get recorded struct data for property id: 4049
+[05/29 16:15:39.538731][info][7184][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x210B7E52810
+[05/29 16:15:39.539108][warning][7184][SensorBase.cpp:386] [AY37943022F] Sensor Color: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 16:15:39.539127][warning][7184][SensorBase.cpp:237] [AY37943022F] Sensor Color: the current device is a playback device and does not support stream recovery
+[05/29 16:15:39.539171][warning][7184][SensorBase.cpp:386] [AY37943022F] Sensor Depth: the current device is a playback device and does not support timestamp anomaly detection
+[05/29 16:15:39.539176][warning][7184][SensorBase.cpp:237] [AY37943022F] Sensor Depth: the current device is a playback device and does not support stream recovery
+[05/29 16:15:39.539219][info][7184][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 16:15:39.539232][info][7184][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 16:15:39.539243][info][7184][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 16:15:39.539247][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 16:15:39.539249][info][7184][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 16:15:39.539373][info][7184][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 16:15:39.539377][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 16:15:39.539379][info][7184][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 16:15:39.539464][info][7184][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 16:15:39.539465][info][7184][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 16:15:39.542611][info][19960][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 16:15:39.567942][info][11136][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 16:15:39.570047][info][7184][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 16:15:39.570055][info][7184][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 16:15:39.570074][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 16:15:39.570258][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 16:15:39.570368][info][7184][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 16:15:39.570376][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 16:15:39.571114][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 16:15:39.571190][info][7184][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 16:15:39.571201][info][7184][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 16:15:39.571219][info][7184][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 16:15:39.571801][info][7184][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 16:15:39.571825][info][7184][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 16:15:39.571842][info][7184][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 16:15:39.571847][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 16:15:39.571853][info][7184][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1920, height: 1080, fps: 30}
+[05/29 16:15:39.572077][info][7184][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 16:15:39.572082][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 16:15:39.572087][info][7184][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 16:15:39.572227][info][7184][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 16:15:39.572231][info][7184][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 16:15:39.574318][info][4424][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 16:15:39.576097][info][15904][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 16:15:44.552383][info][4424][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.139719fps
+[05/29 16:15:44.559508][info][23880][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.157780fps
+[05/29 16:15:44.599104][info][15904][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.212681fps
+[05/29 16:15:44.599179][info][20808][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.218687fps
+[05/29 16:15:46.273266][info][7184][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 16:15:46.273278][info][7184][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 16:15:46.273291][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 16:15:46.273442][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 16:15:46.273490][info][7184][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 16:15:46.273494][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 16:15:46.273599][info][7184][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 16:15:46.273663][info][7184][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 16:15:46.273666][info][7184][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 16:15:46.273679][info][7184][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 16:15:46.276681][info][7184][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x210B7E52810
+[05/29 16:15:46.278899][info][7184][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 16:15:46.278903][info][7184][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
