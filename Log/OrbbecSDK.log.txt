@@ -1,0 +1,895 @@
+[05/27 16:09:00.630937][info][9548][DeviceManager.cpp:25] Current found device(s): (0)
+[05/27 16:09:00.630972][info][9548][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:09:01.653647][info][9548][DeviceManager.cpp:25] Current device(s) list: (0)
+[05/27 16:09:01.653741][warning][9548][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/27 16:14:41.028033][info][10856][DeviceManager.cpp:25] Current found device(s): (0)
+[05/27 16:14:41.028056][info][10856][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:14:42.039963][info][10856][DeviceManager.cpp:25] Current device(s) list: (0)
+[05/27 16:14:42.040057][warning][10856][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/27 16:23:10.038586][warning][15028][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Access denied (insufficient permissions). Try again
+[05/27 16:23:10.097208][warning][15028][UsbEnumeratorLibusb.cpp:407] Failed to open USB device (Access denied (insufficient permissions)), skipping, info.serial and infName may be empty
+[05/27 16:23:10.099723][info][15028][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:23:10.099760][info][15028][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB2.0
+[05/27 16:23:10.099779][info][15028][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:23:11.120331][info][15028][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:23:11.120352][info][15028][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB2.0
+[05/27 16:23:11.120476][warning][15028][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:23:11.120497][warning][15028][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:23:11.120508][warning][15028][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:23:11.158878][info][15028][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:23:11.158927][info][15028][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x222625AD6F0
+[05/27 16:23:11.171030][warning][15028][SensorBase.cpp:147] [AY37943022F] Failed to update default stream profile for sensor due to no matching stream profile found
+[05/27 16:23:11.207653][warning][15028][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:23:11.207740][warning][15028][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:23:11.212491][warning][15028][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:23:11.212519][warning][15028][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:23:11.212527][warning][15028][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: WinUsbPal.cpp(181)
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/27 16:23:11.212610][warning][15028][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):libobsensor::DeviceBase::getComponent
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: class libobsensor::unrecoverable_exception
+ - status: 112
+[05/27 16:23:11.235150][info][15028][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x222625AD6F0
+[05/27 16:23:11.235269][info][15028][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:23:11.235314][info][15028][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:49:16.910025][warning][23664][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Access denied (insufficient permissions). Try again
+[05/27 16:49:16.969848][warning][23664][UsbEnumeratorLibusb.cpp:407] Failed to open USB device (Access denied (insufficient permissions)), skipping, info.serial and infName may be empty
+[05/27 16:49:16.971173][info][23664][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:49:16.971194][info][23664][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:49:16.971199][info][23664][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:49:17.982390][info][23664][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:49:17.982415][info][23664][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:49:17.982523][warning][23664][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:49:17.982549][warning][23664][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:49:17.982564][warning][23664][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:49:18.022929][info][23664][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:49:18.022981][info][23664][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x155B801E660
+[05/27 16:49:18.087321][warning][23664][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:49:18.087422][warning][23664][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:49:18.092379][warning][23664][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:49:18.092412][warning][23664][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:49:18.092419][warning][23664][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: WinUsbPal.cpp(181)
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/27 16:49:18.092451][warning][23664][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):libobsensor::DeviceBase::getComponent
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: class libobsensor::unrecoverable_exception
+ - status: 112
+[05/27 16:49:18.119430][info][23664][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x155B801E660
+[05/27 16:49:18.119531][info][23664][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:49:18.119585][info][23664][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:53:39.815443][warning][23264][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Access denied (insufficient permissions). Try again
+[05/27 16:53:39.875128][warning][23264][UsbEnumeratorLibusb.cpp:407] Failed to open USB device (Access denied (insufficient permissions)), skipping, info.serial and infName may be empty
+[05/27 16:53:39.877595][info][23264][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:53:39.877645][info][23264][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:53:39.877664][info][23264][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:53:40.908306][info][23264][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:53:40.908366][info][23264][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:53:40.908780][warning][23264][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:53:40.908845][warning][23264][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:53:40.908899][warning][23264][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:53:40.946422][info][23264][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:53:40.946461][info][23264][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1817B3B1F40
+[05/27 16:53:41.006517][warning][23264][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:53:41.006599][warning][23264][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:53:41.011437][warning][23264][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(537)
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 16:53:41.011467][warning][23264][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):libobsensor::UsbEnumeratorLibusb::openUsbDevice
+ - msg: Open device failed: Access denied (insufficient permissions)
+ - type: class libobsensor::unrecoverable_exception
+ - status: 113
+[05/27 16:53:41.011474][warning][23264][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: WinUsbPal.cpp(181)
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/27 16:53:41.011506][warning][23264][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):libobsensor::DeviceBase::getComponent
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: class libobsensor::unrecoverable_exception
+ - status: 112
+[05/27 16:53:41.032317][info][23264][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1817B3B1F40
+[05/27 16:53:41.032424][info][23264][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:53:41.032473][info][23264][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:55:25.472543][info][24164][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:55:25.472562][info][24164][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:55:25.472566][info][24164][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:55:26.496273][info][24164][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:55:26.496337][info][24164][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:55:26.496707][warning][24164][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:55:26.496788][warning][24164][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:55:26.496858][warning][24164][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:55:26.536388][info][24164][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:55:26.536424][info][24164][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1AC19783010
+[05/27 16:55:26.536459][warning][24164][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: Pipeline.cpp(226)
+ - msg: No any enabled stream profile
+ - type: INVALID_VALUE
+ - status: 100
+[05/27 16:55:26.538567][info][24164][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1AC19783010
+[05/27 16:56:01.651531][info][23168][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:56:01.651551][info][23168][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:01.651555][info][23168][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:56:02.658686][info][23168][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:56:02.658708][info][23168][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:02.658799][warning][23168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:56:02.658823][warning][23168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:56:02.658836][warning][23168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:56:02.743919][info][23168][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:56:02.743962][info][23168][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x139B46FC970
+[05/27 16:56:02.778549][info][23168][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x139B46FC970
+[05/27 16:56:02.778624][info][23168][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:56:11.655949][info][23592][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:56:11.655971][info][23592][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:11.655976][info][23592][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:56:12.675585][info][23592][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:56:12.675640][info][23592][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:12.675956][warning][23592][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:56:12.676068][warning][23592][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:56:12.676129][warning][23592][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:56:12.717747][info][23592][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:56:12.717783][info][23592][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1346F4032D0
+[05/27 16:56:12.737604][info][23592][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1346F4032D0
+[05/27 16:56:12.737676][info][23592][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:56:37.750758][info][24548][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:56:37.750776][info][24548][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:37.750780][info][24548][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:56:38.774963][info][24548][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:56:38.775012][info][24548][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:38.775138][warning][24548][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:56:38.775158][warning][24548][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:56:38.775170][warning][24548][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:56:38.812636][info][24548][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:56:38.812670][info][24548][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x285AF06E740
+[05/27 16:56:38.846303][info][24548][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x285AF06E740
+[05/27 16:56:38.846362][info][24548][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/27 16:56:44.918754][info][2304][DeviceManager.cpp:25] Current found device(s): (1)
+[05/27 16:56:44.918772][info][2304][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:44.918776][info][2304][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:56:45.931562][info][2304][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/27 16:56:45.931626][info][2304][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/27 16:56:45.932198][warning][2304][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/27 16:56:45.932278][warning][2304][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/27 16:56:45.932348][warning][2304][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/27 16:56:45.972170][info][2304][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/27 16:56:45.972204][info][2304][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x206EE39DD20
+[05/27 16:56:45.992043][info][2304][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x206EE39DD20
+[05/27 16:56:45.992110][info][2304][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:43:32.300121][info][12108][DeviceManager.cpp:25] Current found device(s): (0)
+[05/29 09:43:32.300143][info][12108][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:43:33.331718][info][12108][DeviceManager.cpp:25] Current device(s) list: (0)
+[05/29 09:43:33.331767][warning][12108][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/29 09:43:47.234628][info][13092][DeviceManager.cpp:25] Current found device(s): (0)
+[05/29 09:43:47.234650][info][13092][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:43:48.252957][info][13092][DeviceManager.cpp:25] Current device(s) list: (0)
+[05/29 09:43:48.253013][warning][13092][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/29 09:43:59.268600][info][19200][DeviceManager.cpp:25] Current found device(s): (0)
+[05/29 09:43:59.268623][info][19200][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:44:00.291272][info][19200][DeviceManager.cpp:25] Current device(s) list: (0)
+[05/29 09:44:00.291296][warning][19200][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[05/29 09:48:20.988180][info][11224][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 09:48:20.988198][info][11224][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:20.988202][info][11224][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:48:22.016970][info][11224][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 09:48:22.017032][info][11224][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:22.026165][warning][11224][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 09:48:22.026185][warning][11224][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 09:48:22.026197][warning][11224][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 09:48:22.127686][info][11224][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 09:48:22.128038][info][11224][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x20F5ABAABB0
+[05/29 09:48:22.163815][info][11224][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x20F5ABAABB0
+[05/29 09:48:22.164009][info][11224][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:48:32.341123][info][19696][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 09:48:32.341140][info][19696][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:32.341144][info][19696][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:48:33.371211][info][19696][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 09:48:33.371274][info][19696][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:33.371636][warning][19696][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 09:48:33.371711][warning][19696][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 09:48:33.371785][warning][19696][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 09:48:33.413724][info][19696][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 09:48:33.413759][info][19696][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x23846A8EF80
+[05/29 09:48:33.446236][info][19696][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x23846A8EF80
+[05/29 09:48:33.446291][info][19696][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:48:43.670024][info][7180][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 09:48:43.670043][info][7180][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:43.670048][info][7180][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:48:44.685718][info][7180][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 09:48:44.685776][info][7180][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:48:44.686101][warning][7180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 09:48:44.686294][warning][7180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 09:48:44.686363][warning][7180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 09:48:44.728624][info][7180][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 09:48:44.728658][info][7180][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x232AB99DAF0
+[05/29 09:48:44.759207][info][7180][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 09:48:44.764147][info][7180][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 09:48:44.764159][info][7180][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 09:48:44.764166][info][7180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 09:48:44.764170][info][7180][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 09:48:44.794476][info][7180][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 09:48:44.794481][info][7180][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 09:48:44.794559][info][7180][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 09:48:44.794561][info][7180][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 09:48:44.794571][info][7180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STOPPING@Color
+[05/29 09:48:45.023947][info][7180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 09:48:45.023955][info][7180][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 09:48:45.023956][info][7180][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 09:48:45.024344][info][7180][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 09:48:45.026218][info][7180][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x232AB99DAF0
+[05/29 09:48:45.026281][info][7180][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:53:38.538396][info][9872][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 09:53:38.538417][info][9872][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:53:38.538421][info][9872][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 09:53:39.555667][info][9872][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 09:53:39.555726][info][9872][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 09:53:39.556042][warning][9872][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 09:53:39.556107][warning][9872][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 09:53:39.556164][warning][9872][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 09:53:39.663363][info][9872][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 09:53:39.663396][info][9872][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1AEFF472FC0
+[05/29 09:53:39.736880][info][9872][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 09:53:39.737391][info][9872][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 09:53:39.737404][info][9872][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 09:53:39.737412][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 09:53:39.737416][info][9872][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 09:53:39.765527][info][9872][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: RLE, width: 1280, height: 800, fps: 30}
+[05/29 09:53:39.765538][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 09:53:39.765543][info][9872][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: MJPG, width: 1280, height: 800, fps: 30}
+[05/29 09:53:39.772604][info][9872][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 09:53:39.772609][info][9872][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 09:53:39.933890][info][5688][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 09:53:39.953628][info][8292][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 09:53:40.277637][info][9872][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 09:53:40.277654][info][9872][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 09:53:40.277670][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 09:53:40.348867][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 09:53:40.349144][info][9872][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 09:53:40.349154][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 09:53:40.411357][info][9872][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 09:53:40.411591][info][9872][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 09:53:40.411593][info][9872][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 09:53:40.412094][info][9872][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 09:53:40.439292][info][9872][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1AEFF472FC0
+[05/29 09:53:40.439354][info][9872][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:53:40.441077][info][9872][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 09:53:40.441132][info][9872][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:00:52.287042][info][19180][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:00:52.287063][info][19180][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:00:52.287067][info][19180][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:00:53.301307][info][19180][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:00:53.301371][info][19180][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:00:53.301727][warning][19180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:00:53.301798][warning][19180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:00:53.301860][warning][19180][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:00:53.389607][info][19180][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:00:53.389642][info][19180][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1AC5642CFA0
+[05/29 10:00:53.466275][info][19180][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:00:53.466727][info][19180][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:00:53.466742][info][19180][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:00:53.466750][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:00:53.466753][info][19180][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:00:53.495413][info][19180][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: RLE, width: 1280, height: 800, fps: 30}
+[05/29 10:00:53.495424][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:00:53.495429][info][19180][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: MJPG, width: 1280, height: 800, fps: 30}
+[05/29 10:00:53.502060][info][19180][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:00:53.502065][info][19180][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:00:53.649493][info][11436][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:00:53.669354][info][2024][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:00:53.943097][info][19180][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:00:53.943112][info][19180][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:00:53.943128][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:00:54.012778][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:00:54.013056][info][19180][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:00:54.013066][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:00:54.079172][info][19180][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:00:54.079472][info][19180][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:00:54.079475][info][19180][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:00:54.079858][info][19180][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:00:54.107584][info][19180][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1AC5642CFA0
+[05/29 10:00:54.107659][info][19180][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:00:54.107892][info][19180][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:00:54.107945][info][19180][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:03:19.513223][info][24284][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:03:19.513243][info][24284][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:03:19.513247][info][24284][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:03:20.540778][info][24284][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:03:20.540837][info][24284][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:03:20.541167][warning][24284][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:03:20.541231][warning][24284][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:03:20.541288][warning][24284][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:03:20.627693][info][24284][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:03:20.627728][info][24284][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x21ED0BA0770
+[05/29 10:03:20.690526][info][24284][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:03:20.690991][info][24284][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:03:20.691006][info][24284][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:03:20.691016][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:03:20.691020][info][24284][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:03:20.720211][info][24284][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: RLE, width: 1280, height: 800, fps: 30}
+[05/29 10:03:20.720222][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:03:20.720227][info][24284][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: MJPG, width: 1280, height: 800, fps: 30}
+[05/29 10:03:20.725838][info][24284][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:03:20.725841][info][24284][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:03:20.845324][info][20884][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:03:20.892127][info][11440][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:03:21.314829][warning][10380][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:03:24.347820][warning][5212][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3032ms, last: 10:03:24.298884**]
+[05/29 10:03:25.880786][info][6000][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.990070fps
+[05/29 10:03:25.881489][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.821072fps
+[05/29 10:03:25.901156][info][13668][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:03:25.901284][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.958059fps
+[05/29 10:03:30.377048][warning][19036][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**179 logs in 6029ms, last: 10:03:30.343984**]
+[05/29 10:03:30.899436][info][11440][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.085674fps
+[05/29 10:03:30.904826][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.260801fps
+[05/29 10:03:30.911422][info][20884][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.540916fps
+[05/29 10:03:30.911484][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.540916fps
+[05/29 10:03:35.909977][info][6000][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:03:35.914841][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.946098fps
+[05/29 10:03:35.923616][info][12876][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.734583fps
+[05/29 10:03:35.923718][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.734583fps
+[05/29 10:03:40.920236][info][20884][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.946098fps
+[05/29 10:03:40.923696][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.946098fps
+[05/29 10:03:40.933862][info][20884][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:03:40.933986][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:03:42.391922][warning][8724][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**354 logs in 12014ms, last: 10:03:42.375765**]
+[05/29 10:03:45.927545][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.782131fps
+[05/29 10:03:45.931153][info][20884][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:03:45.944523][info][13668][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:03:45.944634][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:03:50.941468][info][20884][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:03:50.945883][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.091669fps
+[05/29 10:03:50.955020][info][15056][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:03:50.955119][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:03:55.952114][info][15056][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:03:55.956944][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.934143fps
+[05/29 10:03:55.965533][info][20884][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.740517fps
+[05/29 10:03:55.965632][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.740517fps
+[05/29 10:04:00.970087][info][12876][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.898344fps
+[05/29 10:04:00.979236][info][6000][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.922203fps
+[05/29 10:04:00.979512][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.916235fps
+[05/29 10:04:00.985702][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.832935fps
+[05/29 10:04:05.981405][info][6000][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:04:05.989520][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.782131fps
+[05/29 10:04:05.991396][info][15056][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.928171fps
+[05/29 10:04:06.003831][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.862633fps
+[05/29 10:04:06.421051][warning][11828][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**709 logs in 24029ms**]
+[05/29 10:04:10.992726][info][15056][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:04:11.004105][info][12876][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.928171fps
+[05/29 10:04:11.004713][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.994001fps
+[05/29 10:04:11.019954][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.019880fps
+[05/29 10:04:16.000149][info][12876][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.958059fps
+[05/29 10:04:16.008004][info][6000][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.976019fps
+[05/29 10:04:16.008091][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.982012fps
+[05/29 10:04:16.044565][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.055731fps
+[05/29 10:04:21.013469][info][15056][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.922203fps
+[05/29 10:04:21.025803][info][20884][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.898344fps
+[05/29 10:04:21.026100][info][11828][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.898344fps
+[05/29 10:04:21.054670][info][10380][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.940119fps
+[05/29 10:04:21.811030][info][24284][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:04:21.811054][info][24284][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:04:21.811069][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:04:21.871335][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:04:21.871757][info][24284][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:04:21.871774][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:04:21.935778][info][24284][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:04:21.936084][info][24284][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:04:21.936088][info][24284][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:04:21.936528][info][24284][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:04:21.940481][info][24284][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x21ED0BA0770
+[05/29 10:04:21.940627][info][24284][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:04:21.940703][info][24284][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:04:22.847834][warning][24508][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**454 logs in 16426ms, last: 10:04:21.820019**]
+[05/29 10:05:13.941607][info][17140][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:05:13.941681][info][17140][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:05:13.941691][info][17140][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:05:14.957283][info][17140][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:05:14.957332][info][17140][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:05:14.957708][warning][17140][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:05:14.957764][warning][17140][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:05:14.957810][warning][17140][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:05:15.041591][info][17140][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:05:15.041626][info][17140][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x196D48C13B0
+[05/29 10:05:15.103118][info][17140][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:05:15.103498][info][17140][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:05:15.103512][info][17140][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:05:15.103520][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:05:15.103524][info][17140][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:05:15.130536][info][17140][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: RLE, width: 1280, height: 800, fps: 30}
+[05/29 10:05:15.130547][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:05:15.130552][info][17140][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: MJPG, width: 1280, height: 800, fps: 30}
+[05/29 10:05:15.135683][info][17140][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:05:15.135688][info][17140][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:05:15.252442][info][1824][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:05:15.299449][info][12808][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:05:15.727987][warning][22496][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:05:18.758430][warning][4700][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3030ms, last: 10:05:18.707574**]
+[05/29 10:05:20.263160][info][12764][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.139719fps
+[05/29 10:05:20.265585][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.964043fps
+[05/29 10:05:20.309628][info][9696][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.139719fps
+[05/29 10:05:20.309713][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.145739fps
+[05/29 10:05:24.793728][warning][22824][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**176 logs in 6035ms, last: 10:05:24.718983**]
+[05/29 10:05:25.272941][info][1824][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:05:25.276605][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.139719fps
+[05/29 10:05:25.335782][info][12808][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.850746fps
+[05/29 10:05:25.336204][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.844807fps
+[05/29 10:05:30.290213][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.722721fps
+[05/29 10:05:30.291973][info][1824][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.892387fps
+[05/29 10:05:30.364043][info][1824][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.031822fps
+[05/29 10:05:30.364125][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.037796fps
+[05/29 10:05:35.294022][info][1824][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.988007fps
+[05/29 10:05:35.300333][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.139719fps
+[05/29 10:05:35.383829][info][16400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.687189fps
+[05/29 10:05:35.386575][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.669455fps
+[05/29 10:05:36.812345][warning][24204][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**354 logs in 12018ms, last: 10:05:36.776775**]
+[05/29 10:05:40.311061][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.740517fps
+[05/29 10:05:40.313220][info][12808][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.892387fps
+[05/29 10:05:40.416726][info][12808][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.604610fps
+[05/29 10:05:40.416915][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.622265fps
+[05/29 10:05:45.315352][info][16400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.988007fps
+[05/29 10:05:45.321789][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.139719fps
+[05/29 10:05:45.428119][info][16400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.535023fps
+[05/29 10:05:45.428214][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.535023fps
+[05/29 10:05:50.325781][info][9408][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.740517fps
+[05/29 10:05:50.333432][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.728651fps
+[05/29 10:05:50.439555][info][9696][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:05:50.439720][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:05:55.336333][info][9696][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:05:55.339610][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.970030fps
+[05/29 10:05:55.453946][info][9696][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.722721fps
+[05/29 10:05:55.454581][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.716793fps
+[05/29 10:06:00.346625][info][16400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:06:00.366227][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.844807fps
+[05/29 10:06:00.460688][info][16400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.558619fps
+[05/29 10:06:00.460775][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.564522fps
+[05/29 10:06:00.827164][warning][22708][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**711 logs in 24015ms**]
+[05/29 10:06:05.362674][info][16400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.910271fps
+[05/29 10:06:05.374416][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.952078fps
+[05/29 10:06:05.462447][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.594082fps
+[05/29 10:06:05.492649][info][15684][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.616377fps
+[05/29 10:06:10.376187][info][1824][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.922203fps
+[05/29 10:06:10.384345][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.940119fps
+[05/29 10:06:10.481145][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.091669fps
+[05/29 10:06:10.514645][info][15684][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.067703fps
+[05/29 10:06:15.386040][info][16400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:06:15.416566][info][22496][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.815145fps
+[05/29 10:06:15.491352][info][22708][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:06:15.524752][info][16400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:06:16.224188][info][17140][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:06:16.224223][info][17140][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:06:16.224245][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:06:16.411818][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:06:16.412195][info][17140][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:06:16.412224][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:06:16.468076][info][17140][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:06:16.468315][info][17140][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:06:16.468319][info][17140][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:06:16.468798][info][17140][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:06:16.472494][info][17140][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x196D48C13B0
+[05/29 10:06:16.472673][info][17140][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:06:16.472812][info][17140][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:06:17.271283][warning][17900][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**453 logs in 16444ms, last: 10:06:16.226280**]
+[05/29 10:08:09.280360][info][14168][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:08:09.280381][info][14168][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:08:09.280385][info][14168][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:08:10.322577][info][14168][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:08:10.322643][info][14168][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:08:10.323029][warning][14168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:08:10.323094][warning][14168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:08:10.323150][warning][14168][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:08:10.408453][info][14168][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:08:10.408495][info][14168][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x20AFF7461D0
+[05/29 10:08:10.469005][info][14168][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:08:10.469388][info][14168][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:08:10.469402][info][14168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:08:10.469409][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:08:10.469412][info][14168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:08:10.496643][info][14168][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:08:10.496654][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:08:10.496659][info][14168][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:08:10.501945][info][14168][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:08:10.501948][info][14168][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:08:10.626416][info][15904][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:08:10.666969][info][3792][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:08:11.090225][warning][2448][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:08:14.107074][warning][5844][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**90 logs in 3016ms**]
+[05/29 10:08:15.636212][info][3792][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.145739fps
+[05/29 10:08:15.642043][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.139719fps
+[05/29 10:08:15.708766][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.954374fps
+[05/29 10:08:15.709353][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.954374fps
+[05/29 10:08:20.129408][warning][2448][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**176 logs in 6022ms**]
+[05/29 10:08:20.675802][info][3792][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=28.974003fps
+[05/29 10:08:20.706312][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=28.836657fps
+[05/29 10:08:20.720791][info][15904][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.127693fps
+[05/29 10:08:20.720884][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.133705fps
+[05/29 10:08:25.702953][info][15804][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.247911fps
+[05/29 10:08:25.733717][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.928171fps
+[05/29 10:08:25.734136][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.922203fps
+[05/29 10:08:25.734219][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.236277fps
+[05/29 10:08:30.710164][info][20888][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.758339fps
+[05/29 10:08:30.750980][info][10672][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.898344fps
+[05/29 10:08:30.751344][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.898344fps
+[05/29 10:08:30.753771][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.687189fps
+[05/29 10:08:32.138646][warning][2448][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**352 logs in 12009ms**]
+[05/29 10:08:35.712023][info][3792][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.788086fps
+[05/29 10:08:35.752757][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.994001fps
+[05/29 10:08:35.752866][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.994001fps
+[05/29 10:08:35.787721][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.001987fps
+[05/29 10:08:40.722879][info][20888][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.740517fps
+[05/29 10:08:40.763620][info][20888][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:08:40.763710][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:08:40.794089][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.764282fps
+[05/29 10:08:45.733348][info][20888][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:08:45.773835][info][20888][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:08:45.773933][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:08:45.820820][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.844807fps
+[05/29 10:08:50.752391][info][15904][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.886431fps
+[05/29 10:08:50.784362][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:08:50.784529][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:08:50.848552][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.031822fps
+[05/29 10:08:55.754092][info][3792][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.994001fps
+[05/29 10:08:55.803981][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.886431fps
+[05/29 10:08:55.804187][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.886431fps
+[05/29 10:08:55.875648][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.844807fps
+[05/29 10:08:56.146807][warning][17260][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**707 logs in 24008ms, last: 10:08:56.129032**]
+[05/29 10:09:00.764767][info][15804][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:09:00.805395][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.994001fps
+[05/29 10:09:00.838702][info][3792][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.996027fps
+[05/29 10:09:00.902568][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.037796fps
+[05/29 10:09:05.784541][info][15804][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.886431fps
+[05/29 10:09:05.822231][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.904308fps
+[05/29 10:09:05.853748][info][13496][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.916235fps
+[05/29 10:09:05.913767][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.940119fps
+[05/29 10:09:10.785708][info][3792][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.794041fps
+[05/29 10:09:10.834668][info][5844][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.928171fps
+[05/29 10:09:10.868404][info][20888][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.916235fps
+[05/29 10:09:10.923904][info][2448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.740517fps
+[05/29 10:09:11.255548][info][14168][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:09:11.255563][info][14168][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:09:11.255595][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:09:11.295742][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:09:11.296182][info][14168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:09:11.296198][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:09:11.361218][info][14168][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:09:11.361446][info][14168][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:09:11.361450][info][14168][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:09:11.361850][info][14168][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:09:11.365589][info][14168][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x20AFF7461D0
+[05/29 10:09:11.365709][info][14168][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:09:11.365790][info][14168][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:09:12.177986][warning][9960][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**446 logs in 16031ms, last: 10:09:11.260612**]
+[05/29 10:11:18.049390][info][19816][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:11:18.049405][info][19816][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:11:18.049409][info][19816][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:11:19.071741][info][19816][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:11:19.071800][info][19816][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:11:19.072121][warning][19816][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:11:19.072185][warning][19816][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:11:19.072249][warning][19816][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:11:19.155845][info][19816][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:11:19.155879][info][19816][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x18E54B17C80
+[05/29 10:11:19.218032][info][19816][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:11:19.218500][info][19816][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:11:19.218514][info][19816][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:11:19.218522][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:11:19.218525][info][19816][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:11:19.247282][info][19816][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:11:19.247293][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:11:19.247298][info][19816][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:11:19.251771][info][19816][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:11:19.251775][info][19816][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:11:19.356235][info][13932][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:11:19.430052][info][12952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:11:19.797672][warning][12416][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:11:22.803312][warning][12416][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**88 logs in 3005ms**]
+[05/29 10:11:24.374866][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.523239fps
+[05/29 10:11:24.379357][info][12952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.669455fps
+[05/29 10:11:24.439550][info][22012][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:11:24.439704][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.946098fps
+[05/29 10:11:28.816862][warning][12416][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**176 logs in 6013ms**]
+[05/29 10:11:29.392173][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.904308fps
+[05/29 10:11:29.395810][info][5784][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.904308fps
+[05/29 10:11:29.450473][info][12952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:11:29.450547][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:11:34.394872][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.181892fps
+[05/29 10:11:34.420903][info][5784][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.049751fps
+[05/29 10:11:34.461180][info][18904][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:11:34.461281][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:11:39.406230][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.934143fps
+[05/29 10:11:39.437476][info][22012][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.904308fps
+[05/29 10:11:39.481515][info][5784][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.880478fps
+[05/29 10:11:39.481877][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.880478fps
+[05/29 10:11:40.841707][warning][12416][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**354 logs in 12024ms**]
+[05/29 10:11:44.415834][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.946098fps
+[05/29 10:11:44.441666][info][18904][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.982012fps
+[05/29 10:11:44.495121][info][22012][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.922203fps
+[05/29 10:11:44.495766][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.916235fps
+[05/29 10:11:49.422234][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.764282fps
+[05/29 10:11:49.463617][info][5784][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.669455fps
+[05/29 10:11:49.526681][info][12952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.815145fps
+[05/29 10:11:49.526855][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.821072fps
+[05/29 10:11:54.433182][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.940119fps
+[05/29 10:11:54.470199][info][18904][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.964043fps
+[05/29 10:11:54.538211][info][12952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.734583fps
+[05/29 10:11:54.538320][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.734583fps
+[05/29 10:11:59.453559][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.681274fps
+[05/29 10:11:59.475848][info][12952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.970030fps
+[05/29 10:11:59.575141][info][5784][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.388405fps
+[05/29 10:11:59.575720][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.382568fps
+[05/29 10:12:04.462318][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.151758fps
+[05/29 10:12:04.490174][info][5784][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.916235fps
+[05/29 10:12:04.596589][info][22012][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.073690fps
+[05/29 10:12:04.596904][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.073690fps
+[05/29 10:12:04.869050][warning][22448][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**705 logs in 24027ms**]
+[05/29 10:12:09.467505][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.770229fps
+[05/29 10:12:09.494560][info][5784][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.776178fps
+[05/29 10:12:09.601855][info][12952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.970030fps
+[05/29 10:12:09.601951][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.976019fps
+[05/29 10:12:14.477515][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.946098fps
+[05/29 10:12:14.512041][info][12952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.898344fps
+[05/29 10:12:14.612054][info][18904][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:12:14.612158][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:12:19.490390][info][22448][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.922203fps
+[05/29 10:12:19.515832][info][12952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.982012fps
+[05/29 10:12:19.627515][info][22012][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.910271fps
+[05/29 10:12:19.627738][info][12416][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.910271fps
+[05/29 10:12:21.104251][info][19816][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:12:21.104274][info][19816][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:12:21.104293][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:12:21.139503][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:12:21.139933][info][19816][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:12:21.139966][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:12:21.200801][info][19816][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:12:21.201131][info][19816][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:12:21.201134][info][19816][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:12:21.201638][info][19816][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:12:21.203685][info][19816][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x18E54B17C80
+[05/29 10:12:21.203781][info][19816][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:12:21.203846][info][19816][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:12:21.569006][warning][14864][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**479 logs in 16699ms, last: 10:12:21.092231**]
+[05/29 10:12:54.561659][info][15992][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:12:54.561681][info][15992][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:12:54.561686][info][15992][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:12:55.573487][info][15992][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:12:55.573511][info][15992][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:12:55.573629][warning][15992][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:12:55.573655][warning][15992][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:12:55.573667][warning][15992][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:12:55.687336][info][15992][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:12:55.687385][info][15992][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x1D13E21B200
+[05/29 10:12:55.761872][info][15992][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:12:55.762372][info][15992][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:12:55.762388][info][15992][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:12:55.762396][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:12:55.762400][info][15992][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:12:55.791859][info][15992][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:12:55.791869][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:12:55.791874][info][15992][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:12:55.797045][info][15992][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:12:55.797050][info][15992][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:12:55.891653][info][23724][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:12:55.931379][info][15460][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:12:56.333093][warning][14328][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:12:59.338260][warning][14328][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3005ms**]
+[05/29 10:13:00.901794][info][21340][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.139719fps
+[05/29 10:13:00.908814][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.133705fps
+[05/29 10:13:00.942176][info][21340][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.139719fps
+[05/29 10:13:00.942313][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.139719fps
+[05/29 10:13:05.415169][warning][11680][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**177 logs in 6076ms**]
+[05/29 10:13:05.929273][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.681274fps
+[05/29 10:13:05.931674][info][18936][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.827005fps
+[05/29 10:13:05.953360][info][23724][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.934143fps
+[05/29 10:13:05.953773][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.934143fps
+[05/29 10:13:10.931507][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.187925fps
+[05/29 10:13:10.961669][info][15460][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.019880fps
+[05/29 10:13:10.963531][info][19084][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.740517fps
+[05/29 10:13:10.963826][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.746458fps
+[05/29 10:13:15.953617][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.669455fps
+[05/29 10:13:15.975695][info][19084][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.728651fps
+[05/29 10:13:15.975840][info][18936][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.916235fps
+[05/29 10:13:15.976065][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.728651fps
+[05/29 10:13:17.419128][warning][11680][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**357 logs in 12003ms**]
+[05/29 10:13:20.976791][info][21340][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.794041fps
+[05/29 10:13:20.983492][info][18936][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.958059fps
+[05/29 10:13:20.983581][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.958059fps
+[05/29 10:13:20.985584][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.013912fps
+[05/29 10:13:25.984890][info][23724][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.758339fps
+[05/29 10:13:26.005108][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.681274fps
+[05/29 10:13:26.017552][info][21340][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.797379fps
+[05/29 10:13:26.017972][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.797379fps
+[05/29 10:13:31.001974][info][15460][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=30.097666fps
+[05/29 10:13:31.029788][info][21340][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.130087fps
+[05/29 10:13:31.030276][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.130087fps
+[05/29 10:13:31.046914][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.954374fps
+[05/29 10:13:36.020315][info][15460][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.892387fps
+[05/29 10:13:36.048179][info][23724][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.091669fps
+[05/29 10:13:36.048272][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.091669fps
+[05/29 10:13:36.050713][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=30.181892fps
+[05/29 10:13:41.051324][info][15460][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.815145fps
+[05/29 10:13:41.057035][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.764282fps
+[05/29 10:13:41.058244][info][19084][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.540916fps
+[05/29 10:13:41.058301][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.540916fps
+[05/29 10:13:41.425942][warning][14328][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**712 logs in 24006ms**]
+[05/29 10:13:46.069550][info][23724][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.699022fps
+[05/29 10:13:46.073805][info][18936][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.710869fps
+[05/29 10:13:46.073968][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.710869fps
+[05/29 10:13:46.079785][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.663549fps
+[05/29 10:13:51.081806][info][15460][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.958059fps
+[05/29 10:13:51.082654][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.952078fps
+[05/29 10:13:51.084816][info][18936][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.910271fps
+[05/29 10:13:51.113477][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.803299fps
+[05/29 10:13:56.089131][info][15460][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.758339fps
+[05/29 10:13:56.089235][info][14328][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.758339fps
+[05/29 10:13:56.117081][info][19084][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.610493fps
+[05/29 10:13:56.126104][info][11680][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.728651fps
+[05/29 10:13:58.312356][info][15992][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:13:58.312392][info][15992][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:13:58.312426][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:13:58.373529][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:13:58.373809][info][15992][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:13:58.373820][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:13:58.437989][info][15992][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:13:58.438346][info][15992][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:13:58.438351][info][15992][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:13:58.438802][info][15992][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:13:58.442837][info][15992][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x1D13E21B200
+[05/29 10:13:58.443189][info][15992][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:13:58.443385][info][15992][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:13:58.674059][warning][14312][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**497 logs in 17248ms, last: 10:13:58.294272**]
+[05/29 10:22:50.559653][info][9532][DeviceManager.cpp:25] Current found device(s): (1)
+[05/29 10:22:50.559678][info][9532][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:22:50.559683][info][9532][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/29 10:22:51.581572][info][9532][DeviceManager.cpp:25] Current device(s) list: (1)
+[05/29 10:22:51.581596][info][9532][DeviceManager.cpp:34] 	- Name: Gemini2, PID: 0x0670, SN/ID: AY37943022F, Connection: USB3.0
+[05/29 10:22:51.581682][warning][9532][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=108
+[05/29 10:22:51.581707][warning][9532][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=4035
+[05/29 10:22:51.581719][warning][9532][PropertyServer.cpp:87] [AY37943022F] Not added to property map, property not found in OBPropertyBaseInfoMap, id=5003
+[05/29 10:22:51.674919][info][9532][DeviceManager.cpp:199] Device created successfully! Name: Gemini 2, PID: 0x0670, SN/ID: AY37943022F FW: 1.4.92
+[05/29 10:22:51.674957][info][9532][Pipeline.cpp:54] [AY37943022F] Pipeline created with device: {name: Gemini 2, sn: AY37943022F}, @0x2D76A167080
+[05/29 10:22:51.736699][info][9532][Pipeline.cpp:228] [AY37943022F] Check and set config done!
+[05/29 10:22:51.737170][info][9532][Pipeline.cpp:266] [AY37943022F] Try to start streams!
+[05/29 10:22:51.737185][info][9532][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:22:51.737193][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Color
+[05/29 10:22:51.737197][info][9532][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/29 10:22:51.765596][info][9532][VideoSensor.cpp:58] [AY37943022F] Try to start stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:22:51.765609][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPED to STARTING@Depth
+[05/29 10:22:51.765614][info][9532][VideoSensor.cpp:127] [AY37943022F] Start backend stream: {type: Depth, format: Y16, width: 1280, height: 800, fps: 30}
+[05/29 10:22:51.771091][info][9532][Pipeline.cpp:293] [AY37943022F] Start streams done!
+[05/29 10:22:51.771096][info][9532][Pipeline.cpp:250] [AY37943022F] Pipeline start done!
+[05/29 10:22:51.935107][info][14236][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Color
+[05/29 10:22:51.960512][info][17952][SensorBase.cpp:210] [AY37943022F] Stream state changed from STARTING to STREAMING@Depth
+[05/29 10:22:52.400388][warning][9044][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset!
+[05/29 10:22:55.441973][warning][12120][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**89 logs in 3041ms, last: 10:22:55.374381**]
+[05/29 10:22:56.948212][info][17952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.922203fps
+[05/29 10:22:56.948770][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.928171fps
+[05/29 10:22:56.979888][info][16960][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.886431fps
+[05/29 10:22:56.983011][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.716793fps
+[05/29 10:23:01.453880][warning][9044][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**178 logs in 6012ms**]
+[05/29 10:23:01.954891][info][1400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.964043fps
+[05/29 10:23:01.955097][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.964043fps
+[05/29 10:23:01.983388][info][14236][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.576338fps
+[05/29 10:23:01.988975][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.770229fps
+[05/29 10:23:06.970340][info][17952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.710869fps
+[05/29 10:23:06.970940][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.704945fps
+[05/29 10:23:06.991215][info][21440][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.758339fps
+[05/29 10:23:07.006765][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.693104fps
+[05/29 10:23:11.976394][info][1400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.964043fps
+[05/29 10:23:11.976477][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.970030fps
+[05/29 10:23:12.001639][info][17952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.740517fps
+[05/29 10:23:12.039346][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.809221fps
+[05/29 10:23:13.492609][warning][18604][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**352 logs in 12038ms, last: 10:23:13.446135**]
+[05/29 10:23:16.994868][info][17952][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.693104fps
+[05/29 10:23:16.995209][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.693104fps
+[05/29 10:23:17.012536][info][14236][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:23:17.049570][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.940119fps
+[05/29 10:23:22.000143][info][21440][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=30.169830fps
+[05/29 10:23:22.000690][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=30.169830fps
+[05/29 10:23:22.025064][info][21440][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.928171fps
+[05/29 10:23:22.061978][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.928171fps
+[05/29 10:23:27.006976][info][14236][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.764282fps
+[05/29 10:23:27.007140][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.758339fps
+[05/29 10:23:27.033350][info][21440][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.952078fps
+[05/29 10:23:27.074517][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.928171fps
+[05/29 10:23:32.016651][info][14236][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.940119fps
+[05/29 10:23:32.016779][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.946098fps
+[05/29 10:23:32.043634][info][1400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.940119fps
+[05/29 10:23:32.090773][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.904308fps
+[05/29 10:23:37.026902][info][14236][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.540916fps
+[05/29 10:23:37.027541][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.540916fps
+[05/29 10:23:37.053743][info][14236][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.946098fps
+[05/29 10:23:37.147938][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.661854fps
+[05/29 10:23:37.496591][warning][22592][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**709 logs in 24004ms**]
+[05/29 10:23:42.037127][info][14236][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.946098fps
+[05/29 10:23:42.037227][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.940119fps
+[05/29 10:23:42.064863][info][17952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.535023fps
+[05/29 10:23:42.172124][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.862633fps
+[05/29 10:23:47.050124][info][1400][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.922203fps
+[05/29 10:23:47.050614][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.922203fps
+[05/29 10:23:47.074493][info][1400][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.546816fps
+[05/29 10:23:47.187809][info][22592][SensorBase.cpp:379] [AY37943022F] Depth Streaming... frameRate=29.306221fps
+[05/29 10:23:52.058212][info][21440][VideoSensor.cpp:153] [AY37943022F] Color backend frame callback, frameRate=29.952078fps
+[05/29 10:23:52.058319][info][9044][SensorBase.cpp:379] [AY37943022F] Color Streaming... frameRate=29.958059fps
+[05/29 10:23:52.084900][info][17952][VideoSensor.cpp:153] [AY37943022F] Depth backend frame callback, frameRate=29.934143fps
+[05/29 10:23:52.136409][info][9532][Pipeline.cpp:367] [AY37943022F] Try to stop pipeline!
+[05/29 10:23:52.136416][info][9532][Pipeline.cpp:343] [AY37943022F] Try to stop streams!
+[05/29 10:23:52.136435][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Depth
+[05/29 10:23:52.183519][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Depth
+[05/29 10:23:52.183866][info][9532][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Depth
+[05/29 10:23:52.183881][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STREAMING to STOPPING@Color
+[05/29 10:23:52.256656][info][9532][SensorBase.cpp:210] [AY37943022F] Stream state changed from STOPPING to STOPPED@Color
+[05/29 10:23:52.257253][info][9532][Pipeline.cpp:357] [AY37943022F] Sensor stream stopped, sensorType=Color
+[05/29 10:23:52.257259][info][9532][Pipeline.cpp:363] [AY37943022F] Stop streams done!
+[05/29 10:23:52.258131][info][9532][Pipeline.cpp:392] [AY37943022F] Stop pipeline done!
+[05/29 10:23:52.262472][info][9532][Pipeline.cpp:65] [AY37943022F] Pipeline destroyed! @0x2D76A167080
+[05/29 10:23:52.262651][info][9532][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:23:52.262753][info][9532][SensorBase.cpp:47] [AY37943022F] SensorBase is destroyed
+[05/29 10:23:52.493850][warning][19320][Pipeline.cpp:324] [AY37943022F] Output frameset queue is full, drop oldest frameset! [**431 logs in 14997ms, last: 10:23:52.125374**]

@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "C:\\Python 3.10\\python.exe",
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\Python 3.10;C:\\Python 3.10\\Scripts;${env:PATH}"
+    }
+}

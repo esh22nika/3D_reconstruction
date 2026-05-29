@@ -31,6 +31,7 @@ import numpy as np
 import cv2
 import open3d as o3d
 from scipy.spatial.transform import Rotation
+from pyorbbecsdk import *
 
 # ── Orbbec SDK import ──────────────────────────────────────────────────────────
 # Install: pip install pyorbbecsdk
@@ -38,11 +39,15 @@ from scipy.spatial.transform import Rotation
 try:
     from pyorbbecsdk import (
         Pipeline, Config, OBSensorType, OBFormat,
-        OBStreamType, FrameSet, IMUFrame
+        OBStreamType, FrameSet
     )
+
     ORBBEC_AVAILABLE = True
-except ImportError:
-    print("[WARN] pyorbbecsdk not found. Running in MOCK mode for testing.")
+    print("[OK] Orbbec SDK loaded")
+
+except Exception as e:
+    print(f"[WARN] Orbbec SDK failed: {e}")
+    print("[WARN] Running in MOCK mode for testing.")
     ORBBEC_AVAILABLE = False
 
 
@@ -98,23 +103,81 @@ class OrbbecStream:
         self.pipeline = Pipeline()
         cfg = Config()
 
-        # Depth stream: 640x400 Unbinned Dense for best accuracy + speed
-        depth_profile = self.pipeline.get_stream_profile_list(
-            OBSensorType.DEPTH_SENSOR
-        ).get_video_stream_profile(depth_width, depth_height, OBFormat.Y16, fps)
-        cfg.enable_stream(depth_profile)
-
-        # Color stream: 1280x720
-        color_profile = self.pipeline.get_stream_profile_list(
+        # ----- COLOR -----
+        color_profiles = self.pipeline.get_stream_profile_list(
             OBSensorType.COLOR_SENSOR
-        ).get_video_stream_profile(1280, 720, OBFormat.RGB, fps)
+        )
+        color_profile = color_profiles.get_default_video_stream_profile()
+
+        print(
+            f"[COLOR] "
+            f"{color_profile.get_width()}x{color_profile.get_height()} "
+            f"{color_profile.get_fps()}fps "
+            f"{color_profile.get_format()}"
+        )
+
         cfg.enable_stream(color_profile)
 
-        # IMU
-        cfg.enable_stream(OBStreamType.ACCEL_STREAM)
-        cfg.enable_stream(OBStreamType.GYRO_STREAM)
+        # ----- DEPTH -----
+        depth_profiles = self.pipeline.get_stream_profile_list(
+            OBSensorType.DEPTH_SENSOR
+        )
+        depth_profile = depth_profiles.get_video_stream_profile(
+            1280,
+            800,
+            OBFormat.Y16,
+            30
+        )
 
+        print(
+            f"[DEPTH] "
+            f"{depth_profile.get_width()}x{depth_profile.get_height()} "
+            f"{depth_profile.get_fps()}fps "
+            f"{depth_profile.get_format()}"
+        )
+
+        cfg.enable_stream(depth_profile)
+
+        print(
+            f"[DEPTH] "
+            f"{depth_profile.get_width()}x{depth_profile.get_height()} "
+            f"{depth_profile.get_fps()}fps "
+            f"{depth_profile.get_format()}"
+        )
+
+        cfg.enable_stream(depth_profile)
+        self.pipeline.enable_frame_sync()
+
+        try:
+            cfg.set_align_mode(OBAlignMode.ALIGN_D2C_HW)
+            print("[ALIGN] Depth aligned to color")
+        except Exception as e:
+            print("[ALIGN FAIL]", e)
+
+        # ----- IMU -----
+        # try:
+        #     accel_profiles = self.pipeline.get_stream_profile_list(
+        #         OBSensorType.ACCEL_SENSOR
+        #     )
+        #     accel_profile = accel_profiles.get_accel_stream_profile()
+
+        #     gyro_profiles = self.pipeline.get_stream_profile_list(
+        #         OBSensorType.GYRO_SENSOR
+        #     )
+        #     gyro_profile = gyro_profiles.get_gyro_stream_profile()
+
+        #     cfg.enable_stream(accel_profile)
+        #     cfg.enable_stream(gyro_profile)
+
+        #     print("[IMU] Enabled")
+
+        # except Exception as e:
+        #     print(f"[IMU] Could not enable IMU: {e}")
+
+        # Start pipeline
         self.pipeline.start(cfg)
+
+        print("[CAM] Gemini stream started")
         self.camera_param = self.pipeline.get_camera_param()
 
     def get_intrinsics(self):
@@ -143,9 +206,33 @@ class OrbbecStream:
         depth = depth_data.reshape(depth_frame.get_height(), depth_frame.get_width())
         depth = depth.astype(np.float32) * depth_frame.get_depth_scale()
 
-        # Color → uint8 RGB
-        color_data = np.frombuffer(color_frame.get_data(), dtype=np.uint8)
-        color = color_data.reshape(color_frame.get_height(), color_frame.get_width(), 3)
+        print(
+            "[DEBUG DEPTH]",
+            depth.shape,
+            depth.dtype,
+            np.min(depth),
+            np.max(depth)
+        )
+
+        # Color frame (MJPG → BGR)
+        color_data = np.frombuffer(
+            color_frame.get_data(),
+            dtype=np.uint8
+        )
+
+        # Decode MJPG using OpenCV
+        color = cv2.imdecode(color_data, cv2.IMREAD_COLOR)
+
+        if color is None:
+            return None, None, None
+        
+        # Match color resolution to depth
+        if color.shape[:2] != depth.shape[:2]:
+            color = cv2.resize(
+                color,
+                (depth.shape[1], depth.shape[0]),
+                interpolation=cv2.INTER_LINEAR
+            )
 
         # IMU
         imu = None
@@ -226,8 +313,8 @@ class RealtimeSLAM:
         depth_o3d = o3d.geometry.Image(depth)
         rgbd = o3d.geometry.RGBDImage.create_from_color_and_depth(
             color_o3d, depth_o3d,
-            depth_scale=1.0,       # already in metres
-            depth_trunc=8.0,
+            depth_scale=1000.0,       # already in metres
+            depth_trunc=5.0,
             convert_rgb_to_intensity=False
         )
 
